@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - Nexus Gaming</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <header class="main-header">
+        <div class="logo">
+            <h1>NEXUS GAMING</h1>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Inicio</a>
+            <button id="theme-toggle" class="theme-btn" title="Cambiar tema" aria-label="Cambiar tema"><i class="bi bi-moon"></i></button>
+        </nav>
+    </header>
+    
+    <main class="cart-container">
+        <h2>Productos en tu carrito</h2>
+        
+        <ul id="cart-list" class="cart-list"></ul>
+        <p id="empty-message" class="empty" style="display:none;">El carrito está vacío.</p>
+        
+        <button id="btn-clear" class="btn-clear" style="display:none;">Vaciar Carrito</button>
+        
+        <br>
+        <p><a href="index.html" class="back-home">← Volver a la tienda</a></p>
+    </main>
+
+    <script src="js.js"></script>
+</body>
+</html>
